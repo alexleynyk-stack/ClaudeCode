@@ -2,3 +2,5 @@
 1. `npm i`; Python: sherpa-onnx soundfile librosa scipy pillow.
 2. En `../tts/`: sherpa-onnx-supertonic-3-tts-int8-2026-05-11 (tts-models) y sherpa-onnx-whisper-small.en (asr-models), de k2-fsa/sherpa-onnx. En `../mh/`: clon de makehumancommunity/mpfb2 (mallas CC0).
 3. `python human.py ella.json ella.bin.json` (persona), `python voz.py test15.json voz` (voz 9 y tiempos), `python son1.py` (sonido), `bash hoja.sh s1 1.0 2.5` (pruebas), `bash todo.sh` (vídeo, unos 2 min para 13 s).
+4. Short 1: `python voz.py short1.json voz2`, `python build2.py` (une el decorado de escena1.js con short1.js en escena2.js), `python son2.py`, `bash hoja2.sh q 1 5 9` (pruebas), `bash todo2.sh` (vídeo, unos 7 min para 66 s).
+5. Marca: `python buildm.py`, luego `M=foto node rm.mjs marca_ s 720 m_foto 1` y `M=banner ...`.
