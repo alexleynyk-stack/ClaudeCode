@@ -1,0 +1,4 @@
+# Motor 3D (three.js + voz Supertonic)
+1. `npm i`; Python: sherpa-onnx soundfile librosa scipy pillow.
+2. En `../tts/`: sherpa-onnx-supertonic-3-tts-int8-2026-05-11 (tts-models) y sherpa-onnx-whisper-small.en (asr-models), de k2-fsa/sherpa-onnx. En `../mh/`: clon de makehumancommunity/mpfb2 (mallas CC0).
+3. `python human.py ella.json ella.bin.json` (persona), `python voz.py test15.json voz` (voz 9 y tiempos), `python son1.py` (sonido), `bash hoja.sh s1 1.0 2.5` (pruebas), `bash todo.sh` (vídeo, unos 2 min para 13 s).
