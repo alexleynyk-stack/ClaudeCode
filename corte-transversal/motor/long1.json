@@ -1,0 +1,311 @@
+{
+"sid": 9,
+"lines": [
+{
+"k": "a1",
+"t": "Every cable just snapped.",
+"v": 0.98,
+"g": 0.3
+},
+{
+"k": "a2",
+"t": "You're twelve floors up, in the dark. You have two options.",
+"v": 1.0,
+"g": 0.25
+},
+{
+"k": "a3",
+"t": "A. You fall all the way down.",
+"v": 0.97,
+"g": 0.2
+},
+{
+"k": "a4",
+"t": "B. You stay right where you are.",
+"v": 0.97,
+"g": 0.5
+},
+{
+"k": "a5",
+"t": "Let's find out.",
+"v": 0.92,
+"g": 1.7
+},
+{
+"k": "b1",
+"t": "It's B.",
+"v": 0.88,
+"g": 0.5
+},
+{
+"k": "b2",
+"t": "You dropped for less than a second. Then something grabbed you.",
+"v": 0.98,
+"g": 0.35
+},
+{
+"k": "b3",
+"t": "It wasn't a cable. You don't have any cables left.",
+"v": 0.98,
+"g": 0.35
+},
+{
+"k": "b4",
+"t": "So what is holding you right now?",
+"v": 0.94,
+"g": 0.6
+},
+{
+"k": "c1",
+"t": "Look down. Twelve floors below, something is awake.",
+"v": 0.95,
+"g": 0.35
+},
+{
+"k": "c2",
+"t": "It's the counterweight. When you went up, it went down. Now it's sitting at the bottom of the shaft.",
+"v": 1.0,
+"g": 0.3
+},
+{
+"k": "c3",
+"t": "And it's waiting for you.",
+"v": 0.9,
+"g": 0.7
+},
+{
+"k": "d1",
+"t": "But look closer. Right under your feet, there are steel jaws, gripping the rails.",
+"v": 0.98,
+"g": 0.3
+},
+{
+"k": "d2",
+"t": "They were there the whole time. Every single ride. Wide open, almost touching the rail.",
+"v": 1.0,
+"g": 0.3
+},
+{
+"k": "d3",
+"t": "Then you fell. And they bit.",
+"v": 0.93,
+"g": 0.5
+},
+{
+"k": "d4",
+"t": "They're wedges. The more your elevator pulls down, the harder they bite.",
+"v": 0.98,
+"g": 0.3
+},
+{
+"k": "d5",
+"t": "No electricity. No computer. They work even in a blackout.",
+"v": 1.0,
+"g": 0.6
+},
+{
+"k": "e1",
+"t": "But something had to give the order.",
+"v": 0.95,
+"g": 0.35
+},
+{
+"k": "e2",
+"t": "Look up. See that small wheel? It has its own thin rope, tied to your elevator.",
+"v": 0.98,
+"g": 0.3
+},
+{
+"k": "e3",
+"t": "It's called the governor. And it only cares about one thing. How fast you're moving.",
+"v": 0.98,
+"g": 0.3
+},
+{
+"k": "e4",
+"t": "Normal speed, it just spins. Too fast, and two weights swing out. The wheel locks.",
+"v": 0.98,
+"g": 0.3
+},
+{
+"k": "e5",
+"t": "The rope stops. You don't. And that one pull slams the jaws shut.",
+"v": 0.98,
+"g": 0.35
+},
+{
+"k": "e6",
+"t": "All of that, before you could even scream.",
+"v": 0.95,
+"g": 0.7
+},
+{
+"k": "f1",
+"t": "The first man to show this to the world used his own body.",
+"v": 0.98,
+"g": 0.3
+},
+{
+"k": "f2",
+"t": "New York, eighteen fifty-four. Elisha Otis goes up on a platform, high above the crowd.",
+"v": 1.0,
+"g": 0.3
+},
+{
+"k": "f3",
+"t": "There is only one rope. And he tells his assistant to cut it.",
+"v": 0.95,
+"g": 1.0
+},
+{
+"k": "f4",
+"t": "The platform drops a few inches. And stops.",
+"v": 0.94,
+"g": 0.35
+},
+{
+"k": "f5",
+"t": "All safe, he says.",
+"v": 0.92,
+"g": 0.7
+},
+{
+"k": "g1",
+"t": "So an elevator can never fall?",
+"v": 0.95,
+"g": 0.4
+},
+{
+"k": "g2",
+"t": "It can. But that time, it took a bomber.",
+"v": 0.94,
+"g": 0.5
+},
+{
+"k": "g3",
+"t": "July, nineteen forty-five. A plane is lost in the fog over Manhattan.",
+"v": 0.98,
+"g": 0.3
+},
+{
+"k": "g4",
+"t": "It hits the Empire State Building. It breaks the cables of an elevator. And the safety cable, too.",
+"v": 1.0,
+"g": 0.3
+},
+{
+"k": "g5",
+"t": "No order. No jaws. Nothing.",
+"v": 0.92,
+"g": 0.4
+},
+{
+"k": "g6",
+"t": "There was a woman inside. She fell seventy-five floors.",
+"v": 0.96,
+"g": 0.4
+},
+{
+"k": "g7",
+"t": "And she lived. But that's another story.",
+"v": 0.95,
+"g": 0.7
+},
+{
+"k": "h1",
+"t": "Back to you. The jaws are holding. The lights come back.",
+"v": 0.98,
+"g": 0.3
+},
+{
+"k": "h2",
+"t": "And the doors open. Just a little.",
+"v": 0.95,
+"g": 0.35
+},
+{
+"k": "h3",
+"t": "You're stuck between two floors. There's a gap, just big enough for you.",
+"v": 0.98,
+"g": 0.3
+},
+{
+"k": "h4",
+"t": "Climb out, or stay in? Three seconds.",
+"v": 1.0,
+"g": 2.9
+},
+{
+"k": "h5",
+"t": "Stay in. Under that gap is the shaft. And you know who's down there.",
+"v": 0.96,
+"g": 0.35
+},
+{
+"k": "h6",
+"t": "So you press the alarm. You have plenty of air. And you wait.",
+"v": 0.98,
+"g": 0.6
+},
+{
+"k": "i1",
+"t": "One hour later, they get you out. You're safe.",
+"v": 0.97,
+"g": 0.4
+},
+{
+"k": "i2",
+"t": "But you still have to go down. Twelve floors. And your legs are shaking.",
+"v": 0.98,
+"g": 0.3
+},
+{
+"k": "i3",
+"t": "So you take the other elevator.",
+"v": 0.92,
+"g": 0.5
+},
+{
+"k": "i4",
+"t": "The doors close. It starts to move. And above your head.",
+"v": 0.95,
+"g": 0.45
+},
+{
+"k": "i5",
+"t": "One cable. Two. Three. Four.",
+"v": 0.8,
+"g": 0.5
+},
+{
+"k": "i6",
+"t": "There is only one left.",
+"v": 0.9,
+"g": 0.4
+},
+{
+"k": "q",
+"t": "Can one single cable hold you?",
+"v": 0.95,
+"g": 0.3
+},
+{
+"k": "A",
+"t": "A. No. It snaps too.",
+"v": 0.95,
+"g": 0.3
+},
+{
+"k": "B",
+"t": "B. Yes. One is enough.",
+"v": 0.95,
+"g": 0.35
+},
+{
+"k": "z",
+"t": "Vote now. The answer is in the next video.",
+"v": 0.95,
+"g": 1.6
+}
+]
+}
