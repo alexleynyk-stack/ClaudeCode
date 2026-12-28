@@ -13,6 +13,7 @@ Canal de YouTube en inglés de entretenimiento: gancho visual, historia contada 
 - Avisos de 2:47, 9:05 y 19:00: creados el 28 de diciembre.
 - Aprobadas por Alex: la imagen y la voz de la prueba.
 - Subida: Windsor, youtube, `upload_video`, con `video_url` = enlace raw.githubusercontent.com del .mp4 en esta rama. Funciona: probado el 28 de diciembre. El plan permite una subida al día y se libera a las 9:00 de Madrid.
+- Canal verificado: lo dijo Alex el 28 de diciembre. La miniatura del largo del martes 29 se pone después de subirlo.
 - `marca/`: banner (con el nombre nuevo), foto y descripción hechos; Alex aprobó banner y foto el 28 de diciembre. Faltan por poner. Se ponen en YouTube Studio desde una sesión en su ordenador con Claude in Chrome.
 - Motor: `motor/LEEME.md`. Los guiones en español y las fuentes están en el zip de traspaso de Alex.
 
