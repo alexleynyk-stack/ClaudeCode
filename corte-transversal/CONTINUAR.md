@@ -2,8 +2,8 @@
 Canal de YouTube en inglés de entretenimiento: gancho visual, historia contada a «you», dato real comprobado, corte en lo más alto y votación A/B. El siguiente vídeo abre con la respuesta. No es un canal de ascensores y no se mezcla con otros canales de Alex. Alex solo aprueba: no pedirle que elija ni suba archivos. Todo gratis. Hablarle en español, corto y claro. Las cuentas de Windsor están en la memoria, no aquí: este repositorio es público.
 
 ## Estado
-- Jueves 31: `videos/2026-12-31-how-many-cables` (Short, 63 s) hecho y revisado. Falta que Alex lo apruebe. Vota «What saved her?»: el Short del viernes 1 abre con la respuesta B (los cables rotos amontonados en el foso). Las fuentes no coinciden en el motivo exacto (también el aire comprimido): contrastarlo y contarlo con cuidado.
-- Miércoles 30: `videos/2026-12-30-every-elevator-cable-snaps` (3:07, horizontal) hecho y revisado. Falta que Alex lo apruebe. El Short del jueves 31 abre con la respuesta B (un cable basta).
+- Jueves 31: `videos/2026-12-31-how-many-cables` (Short, 63 s) hecho y revisado. Alex lo aprobó el 28 de diciembre para el jueves 31 a las 19:00 de Madrid. Falta subirlo (miércoles 30 por la mañana). Vota «What saved her?»: el Short del viernes 1 abre con la respuesta B (los cables rotos amontonados en el foso). Las fuentes no coinciden en el motivo exacto (también el aire comprimido): contrastarlo y contarlo con cuidado.
+- Miércoles 30: `videos/2026-12-30-every-elevator-cable-snaps` (3:07, horizontal) hecho y revisado. Alex aprobó vídeo y miniatura el 28 de diciembre para el miércoles 30 a las 19:00 de Madrid. Falta subirlo (martes 29 por la mañana). El Short del jueves 31 abre con la respuesta B (un cable basta).
 - Nombre: Alex lo cambió el 28 de diciembre a «Pick or Panic» (con C, identificador pick_or_panic1) porque «Your Move, Human» ya era de otro canal activo. No usar el nombre antiguo.
 - Avisos de 2:47, 9:05 y 19:00: creados el 28 de diciembre.
 - Aprobados por Alex: la imagen y la voz de la prueba, y el Short del martes 29 (`videos/2026-12-29-elevator-that-wont-stop`), para el martes 29 a las 19:00 de Madrid. Falta subirlo.
