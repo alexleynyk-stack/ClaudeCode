@@ -3,7 +3,7 @@ Canal de YouTube en inglés de entretenimiento: gancho visual, historia contada 
 
 ## Estado
 - El 28 de diciembre Alex pidió adelantar todos los vídeos un día, sin repetir ni dejar huecos. Los tres primeros están aprobados con sus fechas nuevas. Cada vídeo se sube a las 9:05 del mismo día en que sale a las 19:00.
-- Lunes 28: `videos/2026-12-28-elevator-that-wont-stop` (Short). Aprobado. Falta subirlo.
+- Lunes 28: `videos/2026-12-28-elevator-that-wont-stop` (Short). SUBIDO el 28 por la mañana y programado para las 19:00: id bhBao_l7w_Y.
 - Martes 29: `videos/2026-12-29-every-elevator-cable-snaps` (largo, 3:07) y su miniatura .jpg. Aprobado. Falta subirlo.
 - Miércoles 30: `videos/2026-12-30-how-many-cables` (Short, 63 s). Aprobado. Falta subirlo. Vota «What saved her?»: el Short del jueves 31 abre con la respuesta B (los cables rotos amontonados en el foso). Las fuentes no coinciden en el motivo exacto (también el aire comprimido): contrastarlo y contarlo con cuidado.
 - Jueves 31: `videos/2026-12-31-she-fell-75-floors` (Short, 63 s). Aprobado por Alex el 28 de diciembre. Falta subirlo.
@@ -12,8 +12,7 @@ Canal de YouTube en inglés de entretenimiento: gancho visual, historia contada 
 - Nombre: Alex lo cambió el 28 de diciembre a «Pick or Panic» (con C, identificador pick_or_panic1) porque «Your Move, Human» ya era de otro canal activo. No usar el nombre antiguo.
 - Avisos de 2:47, 9:05 y 19:00: creados el 28 de diciembre.
 - Aprobadas por Alex: la imagen y la voz de la prueba.
-- Subida: Windsor, youtube, `upload_video`, con `video_url` = enlace raw.githubusercontent.com del .mp4 en esta rama. El enlace responde; la subida no se ha probado. El plan permite una subida al día y se libera a las 9:00 de Madrid.
-- El 27 de diciembre ya se gastó la subida del día: la primera posible es el lunes 28 a partir de las 9:00 de Madrid.
+- Subida: Windsor, youtube, `upload_video`, con `video_url` = enlace raw.githubusercontent.com del .mp4 en esta rama. Funciona: probado el 28 de diciembre. El plan permite una subida al día y se libera a las 9:00 de Madrid.
 - `marca/`: banner (con el nombre nuevo), foto y descripción hechos; Alex aprobó banner y foto el 28 de diciembre. Faltan por poner. Se ponen en YouTube Studio desde una sesión en su ordenador con Claude in Chrome.
 - Motor: `motor/LEEME.md`. Los guiones en español y las fuentes están en el zip de traspaso de Alex.
 
