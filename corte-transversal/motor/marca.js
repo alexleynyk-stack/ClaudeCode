@@ -13,6 +13,6 @@ window.cuadro=t=>{for(const o of[FR,SH,cabs,ARM])o.visible=false;CT.visible=true
  else{grade.uniforms.ex.value=1.15;pared.visible=true;CT.position.set(.84,0,-1.75);camset(0,1.44,4.2,0,1.44,-1.5,lp(23,23,0),0);eyesC(1.1,-.30,.0,1);CL2.intensity=30;
   S.add(p.g);p.g.scale.setScalar(1);p.g.position.set(-1.52,.02,-1.2);p.g.visible=true;PF.intensity=26;PB.intensity=30;pose(1,{ny:.55,body:.5,k:.7,nx:.02,g:.25});p.mira(.35,0);p.cara({wide:.9,browup:.8,open:.2,part:.3});comp.render();ox.drawImage(gl,0,0,cw,chh);
   const g=ox.createLinearGradient(700,0,1860,0);g.addColorStop(0,'rgba(4,4,8,0)');g.addColorStop(.3,'rgba(4,4,8,.0)');g.addColorStop(1,'rgba(4,4,8,0)');ox.fillStyle=g;ox.fillRect(0,0,cw,chh);
-  ox.textAlign='left';ox.fillStyle='#fff';ox.shadowColor='rgba(0,0,0,.95)';ox.shadowBlur=40;ox.font='700 112px Archivo';ox.fillText('Your Move,',560,690);ox.fillText('Human',560,816);ox.font='700 46px Archivo';ox.fillStyle='#ffb27a';ox.fillText('You pick what happens next.',564,892);ox.shadowBlur=0}
+  ox.textAlign='left';ox.fillStyle='#fff';ox.shadowColor='rgba(0,0,0,.95)';ox.shadowBlur=40;ox.font='700 112px Archivo';ox.font='700 138px Archivo';ox.fillText('Pick or',556,680);ox.fillStyle='#ff5a2c';ox.fillText('Panic',556,816);ox.font='700 46px Archivo';ox.fillStyle='#ffb27a';ox.fillText('You pick what happens next.',564,892);ox.shadowBlur=0}
  return oc.toDataURL('image/png').split(',')[1]};
 const planta0=()=>{beams.position.y=.9};

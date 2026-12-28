@@ -1,11 +1,13 @@
-# Your Move, Human: cómo seguir (28 dic 2026)
+# Pick or Panic: cómo seguir (28 dic 2026)
 Canal de YouTube en inglés de entretenimiento: gancho visual, historia contada a «you», dato real comprobado, corte en lo más alto y votación A/B. El siguiente vídeo abre con la respuesta. No es un canal de ascensores y no se mezcla con otros canales de Alex. Alex solo aprueba: no pedirle que elija ni suba archivos. Todo gratis. Hablarle en español, corto y claro. Las cuentas de Windsor están en la memoria, no aquí: este repositorio es público.
 
 ## Estado
+- Nombre: Alex lo cambió el 28 de diciembre a «Pick or Panic» (con C, identificador pick_or_panic1) porque «Your Move, Human» ya era de otro canal activo. No usar el nombre antiguo.
+- Avisos de 2:47, 9:05 y 19:00: creados el 28 de diciembre.
 - Aprobados por Alex: la imagen y la voz de la prueba, y el Short del martes 29 (`videos/2026-12-29-elevator-that-wont-stop`), para el martes 29 a las 19:00 de Madrid. Falta subirlo.
 - Subida: Windsor, youtube, `upload_video`, con `video_url` = enlace raw.githubusercontent.com del .mp4 en esta rama. El enlace responde; la subida no se ha probado. El plan permite una subida al día y se libera a las 9:00 de Madrid.
 - El 27 de diciembre ya se gastó la subida del día: la primera posible es el lunes 28 a partir de las 9:00 de Madrid.
-- `marca/`: banner, foto y descripción hechos; Alex no ha dicho aún si le gustan. Se ponen en YouTube Studio desde una sesión en su ordenador con Claude in Chrome.
+- `marca/`: banner (con el nombre nuevo), foto y descripción hechos; Alex no ha dicho aún si le gustan. Se ponen en YouTube Studio desde una sesión en su ordenador con Claude in Chrome.
 - Motor: `motor/LEEME.md`. Los guiones en español y las fuentes están en el zip de traspaso de Alex.
 
 ## Calendario (19:00 de Madrid)
