@@ -5,3 +5,4 @@
 4. Short 1: `python voz.py short1.json voz2`, `python build2.py` (une el decorado de escena1.js con short1.js en escena2.js), `python son2.py`, `bash hoja2.sh q 1 5 9` (pruebas), `bash todo2.sh` (vídeo, unos 7 min para 66 s).
 5. Marca: `python buildm.py`, luego `M=foto node rm.mjs marca_ s 720 m_foto 1` y `M=banner ...`.
 6. Largo 1 (horizontal, `HZ=1`): `python human.py otis.json otis.bin.json`, `python voz.py long1.json voz3` (4 min), `python build3.py`, `python son3.py`, `bash hoja3.sh q p0_.5 p12_.3` (pruebas: plano_fracción), `bash todo3.sh` (vídeo; si se corta, sigue donde iba).
+7. Short 2: `python voz.py short2.json voz4`, `python build4.py`, `python son4.py`, `bash hoja4.sh q p0_.5 p3_.4` (pruebas), `bash todo4.sh`. Necesita `otis.bin.json` (paso 6).
