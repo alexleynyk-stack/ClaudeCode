@@ -1,0 +1,35 @@
+# Lo que funciona en canales pequeños de nuestro nicho
+Leído en las páginas públicas de YouTube el 28 dic 2026 (visitas redondeadas por YouTube). Se aprende el método; no se copian vídeos, guiones ni dibujos.
+
+| Canal | Suscriptores | Vídeos vistos | Mediana | Mejor | Qué hace |
+|---|---|---|---|---|---|
+| hope-or-nope | 9.810 | 14 | 62.500 | 2,4 M | Elige una pastilla o un huevo; se ve qué te toca |
+| thecreeptor | 12.800 | 4 | 262.500 | 402.000 | «Did you survive…?»: eliges, tienes vidas, «YOU'RE DEAD» |
+| nightscrolI | 788 | 8 | 14.500 | 147.000 | Qué puerta eliges para sobrevivir |
+| OverDone3D | 3.480 | 14 | 127.000 | 2,2 M | Escondites secretos en 3D |
+| BadHideouts | 2.900 | 10 | 50.000 | 1,3 M | Escondites; cada solución crea otro problema |
+| WinkLore | 3.980 | 32 | unos 27.000 | 3,5 M | Historias reales de alguien que puede perderlo todo |
+| loafishyt | 2.290 | 48 | 30.000 | 347.000 | Qué pasa si tu avión no puede frenar; velocímetro en pantalla |
+| CutItOpen3D | 1.220 | 48 | 24.000 | 538.000 | Alguien hace algo raro antes de una catástrofe |
+
+## Conclusiones
+1. La elección se resuelve en el mismo vídeo. Krampus (thecreeptor): 172.000 visitas y unos 4.000 comentarios. Un Short explicativo de 2 M (SIM3DExplains): 126.
+2. Peligro en la primera frase y algo ya ocurriendo en el primer fotograma.
+3. Cada solución trae un problema nuevo.
+4. Un marcador en pantalla (planta, velocidad, tiempo o vidas) ayuda a seguir la historia.
+5. Los temas se agotan: holestory3d tuvo dos Shorts de 14 M y los últimos están casi todos por debajo de 40.000. Cambiar de escenario cada pocos vídeos.
+6. En la búsqueda de YouTube, los Shorts de cables de ascensor que salieron se movían entre unas 400 y 15.000 visitas. Es un tema para empezar, no para quedarse.
+7. Según el autor de WinkLore, citado por ViralDub, ningún Short suyo con menos del 72 % de «se quedaron a verlo» pasó de 4.400 visitas. Medir ese dato en los nuestros.
+Límite: solo vemos los que YouTube enseña, así que hay sesgo hacia los que salieron bien.
+
+## Reglas para nuestros vídeos
+- Pregunta A/B con cuenta atrás («PICK. NOW.») y respuesta en ese mismo vídeo, desde el Short del 1 de enero. Al final, otra pregunta para el siguiente.
+- Menos de 65 segundos. Entre 2 y 3 decisiones por Short cuando la historia lo permita.
+- No más de 5 o 6 vídeos seguidos con el mismo escenario, y con desenlaces distintos.
+
+## Monetización (YouTube Help)
+- 1.000 suscriptores y, hasta el 31 ene 2027, 4.000 horas en un año o 10 M de visitas de Shorts en 90 días. Desde el 1 feb 2027, los canales nuevos necesitan 8.000 horas o 20 M (support.google.com/youtube/answer/12843009).
+- No se paga el contenido de plantilla ni «los mismos personajes en la misma situación con el mismo final». Sí se paga usar IA para un personaje y una historia propios (support.google.com/youtube/answer/1311392).
+
+## Repaso diario
+Pocas consultas y sin forzar: si YouTube frena, parar y seguir otro día. Actualizar la tabla solo si hay algo nuevo y aplicar una mejora concreta al vídeo siguiente.

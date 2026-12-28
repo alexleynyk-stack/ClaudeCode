@@ -1,0 +1,1 @@
+n=$1;ffmpeg -v error -y -f concat -i l$n.txt -i mix$n.wav -map 0:v -map 1:a -c:v libx264 -preset medium -crf 21 -maxrate 9M -bufsize 18M -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart short$((n-2)).mp4&&ls -la short$((n-2)).mp4

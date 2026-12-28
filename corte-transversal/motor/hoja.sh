@@ -1,3 +1,9 @@
-# hoja.sh salida t1..t8 : dos procesos en paralelo
-o=$1;shift;rm -rf h_$o;n=$(( ($#+1)/2 ));timeout 95 node r.mjs escena1 s 540 h_$o "${@:1:$n}" & timeout 95 node r.mjs escena1 s 540 h_$o "${@:$((n+1))}" & wait
-i="";c="";k=0;for t in "$@";do i="$i -i h_$o/$t.jpg";done;h=$((($#+1)/2));ffmpeg -v error -y $i -filter_complex "$(for((k=0;k<h;k++));do printf "[$k]";done)hstack=$h[a];$(for((k=h;k<2*h;k++));do printf "[$k]";done)hstack=$h[b];[a][b]vstack,scale=1800:-1" $o.jpg
+# hoja4.sh salida p0_.5 ... : pruebas verticales del Short 2 (4 procesos, 8 por fila)
+o=$1;shift;rm -rf h_$o;mkdir h_$o;a=("$@");for k in 0 1 2 3;do b=();for((i=k;i<${#a[@]};i+=4));do b+=(${a[i]});done;[ ${#b[@]} -gt 0 ]&&timeout 90 node r.mjs $E s 360 h_$o ${b[@]} & done;wait
+f=();for t in "$@";do f+=(h_$o/$t.jpg);done;python3 -c "
+import sys;from PIL import Image
+f=sys.argv[2:];w,h,n=216,384,10;r=-(-len(f)//n);o=Image.new('RGB',(w*min(n,len(f)),h*r))
+for i,p in enumerate(f):
+  try:o.paste(Image.open(p).resize((w,h)),(i%n*w,i//n*h))
+  except Exception as e:print(e)
+o.save(sys.argv[1])" $o.jpg ${f[@]}
