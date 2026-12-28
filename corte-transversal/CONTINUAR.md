@@ -6,8 +6,8 @@ Canal de YouTube en inglés de entretenimiento: gancho visual, historia contada 
 - Lunes 28: `videos/2026-12-28-elevator-that-wont-stop` (Short). Aprobado. Falta subirlo.
 - Martes 29: `videos/2026-12-29-every-elevator-cable-snaps` (largo, 3:07) y su miniatura .jpg. Aprobado. Falta subirlo.
 - Miércoles 30: `videos/2026-12-30-how-many-cables` (Short, 63 s). Aprobado. Falta subirlo. Vota «What saved her?»: el Short del jueves 31 abre con la respuesta B (los cables rotos amontonados en el foso). Las fuentes no coinciden en el motivo exacto (también el aire comprimido): contrastarlo y contarlo con cuidado.
-- Jueves 31: `videos/2026-12-31-she-fell-75-floors` (Short, 63 s). Hecho y revisado. FALTA que Alex lo apruebe.
-- Viernes 1: `videos/2027-01-01-the-power-goes-out` (Short, 55 s). Hecho y revisado. FALTA que Alex lo apruebe. Es el primero con elección y cuenta atrás dentro del vídeo («PICK. NOW.»). El Short del sábado 2 abre con la respuesta B: en casi todos los ascensores de EE. UU. ese botón no acelera nada al pasajero, porque las puertas deben seguir abiertas un mínimo de tiempo; con la llave de bomberos sí funciona.
+- Jueves 31: `videos/2026-12-31-she-fell-75-floors` (Short, 63 s). Aprobado por Alex el 28 de diciembre. Falta subirlo.
+- Viernes 1: `videos/2027-01-01-the-power-goes-out` (Short, 55 s). Aprobado por Alex el 28 de diciembre. Falta subirlo. Es el primero con elección y cuenta atrás dentro del vídeo («PICK. NOW.»). El Short del sábado 2 abre con la respuesta B: en casi todos los ascensores de EE. UU. ese botón no acelera nada al pasajero, porque las puertas deben seguir abiertas un mínimo de tiempo; con la llave de bomberos sí funciona.
 - `APRENDIZAJES.md`: qué funciona en canales pequeños del nicho y las reglas que aplicamos. Alex pidió el 28 de diciembre mejorar el canal todos los días: repaso diario en el trabajo de noche. Se aprende el método; no se copian vídeos.
 - Nombre: Alex lo cambió el 28 de diciembre a «Pick or Panic» (con C, identificador pick_or_panic1) porque «Your Move, Human» ya era de otro canal activo. No usar el nombre antiguo.
 - Avisos de 2:47, 9:05 y 19:00: creados el 28 de diciembre.
