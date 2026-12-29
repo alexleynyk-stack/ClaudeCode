@@ -7,3 +7,4 @@
 6. Largo 1 (horizontal, `HZ=1`): `python human.py otis.json otis.bin.json`, `python voz.py long1.json voz3` (4 min), `python build3.py`, `python son3.py`, `bash hoja3.sh q p0_.5 p12_.3` (pruebas: plano_fracción), `bash todo3.sh` (vídeo; si se corta, sigue donde iba).
 7. Short 2: `python voz.py short2.json voz4`, `python build4.py`, `python son4.py`, `bash hoja4.sh q p0_.5 p3_.4` (pruebas), `bash todo4.sh`. Necesita `otis.bin.json` (paso 6).
 8. Shorts 3 y 4 (n=5 o 6): `python voz.py short3.json voz5`, `python build56.py 5`, `python son56.py 5`, `E=escena5 bash hoja.sh t p0_.5` (pruebas), `bash todo56.sh 5`, `bash junta56.sh 5`. Para el 4: short4.json, voz6 y 6.
+9. Short 5: igual que el paso 8 con short5.json, voz7 y 7.

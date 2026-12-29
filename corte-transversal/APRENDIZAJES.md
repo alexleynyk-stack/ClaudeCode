@@ -12,6 +12,16 @@ Leído en las páginas públicas de YouTube el 28 dic 2026 (visitas redondeadas 
 | loafishyt | 2.290 | 48 | 30.000 | 347.000 | Qué pasa si tu avión no puede frenar; velocímetro en pantalla |
 | CutItOpen3D | 1.220 | 48 | 24.000 | 538.000 | Alguien hace algo raro antes de una catástrofe |
 
+Añadidos el 29 dic 2026:
+
+| Canal | Suscriptores | Vídeos vistos | Mediana | Qué hace |
+|---|---|---|---|---|
+| 10minutesleftpov | 998 | 9 | 20.000 | «10 Minutes of Air Left. The Submarine Is Sinking»: tiempo límite desde el título |
+| shewentballistic | 115 | 28 | 8.100 | «How Sailors Escape a Sunken Submarine» |
+| proveitsyoupov | 3.880 | 48 | 6.100 | «POV: You're the Monster Under the Bed» (54.000): el giro es quién eres tú |
+
+En la misma búsqueda, los «elige una puerta» hechos con Roblox o monigotes se quedan casi todos entre 1.000 y 3.000: elegir no basta, hace falta peligro y una historia.
+
 ## Conclusiones
 1. La elección se resuelve en el mismo vídeo. Krampus (thecreeptor): 172.000 visitas y unos 4.000 comentarios. Un Short explicativo de 2 M (SIM3DExplains): 126.
 2. Peligro en la primera frase y algo ya ocurriendo en el primer fotograma.
@@ -26,6 +36,9 @@ Límite: solo vemos los que YouTube enseña, así que hay sesgo hacia los que sa
 - Pregunta A/B con cuenta atrás («PICK. NOW.») y respuesta en ese mismo vídeo, desde el Short del 1 de enero. Al final, otra pregunta para el siguiente.
 - Menos de 65 segundos. Entre 2 y 3 decisiones por Short cuando la historia lo permita.
 - No más de 5 o 6 vídeos seguidos con el mismo escenario, y con desenlaces distintos.
+
+- Desde el Short del 2 de enero: cuenta atrás grande en pantalla cuando la historia tiene un límite de tiempo real.
+- Próximo escenario: submarino hundido con el aire contado (propuesta para el viernes 8).
 
 ## Monetización (YouTube Help)
 - 1.000 suscriptores y, hasta el 31 ene 2027, 4.000 horas en un año o 10 M de visitas de Shorts en 90 días. Desde el 1 feb 2027, los canales nuevos necesitan 8.000 horas o 20 M (support.google.com/youtube/answer/12843009).
