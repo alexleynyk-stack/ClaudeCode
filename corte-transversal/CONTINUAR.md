@@ -3,8 +3,8 @@ Canal de YouTube en inglés de entretenimiento: gancho visual, historia contada 
 
 ## Estado
 - El 28 de diciembre Alex pidió adelantar todos los vídeos un día, sin repetir ni dejar huecos. Los tres primeros están aprobados con sus fechas nuevas. Cada vídeo se sube a las 9:05 del mismo día en que sale a las 19:00.
-- Lunes 28: `videos/2026-12-28-elevator-that-wont-stop` (Short). PÚBLICO desde el 28 a las 19:00, comprobado: id bhBao_l7w_Y.
-- Martes 29: `videos/2026-12-29-every-elevator-cable-snaps` (largo, 3:07) y su miniatura .jpg. Aprobado. Falta subirlo.
+- Lunes 28: `videos/2026-12-28-elevator-that-wont-stop` (Short). PÚBLICO desde el 28 a las 19:00, comprobado: id bhBao_l7w_Y. A las 14 h: 6 visitas en el contador público y 1 comentario ajeno (elige A). Windsor aún no da estadísticas. Decidir a las 48 h (miércoles 30 por la tarde): si apenas se muestra, cambiar título, descripción o tema; si se muestra y lo pasan, cambiar los 3 primeros segundos de los siguientes.
+- Martes 29: `videos/2026-12-29-every-elevator-cable-snaps` (largo, 3:07) y su miniatura .jpg. SUBIDO el 29 a las 9:10 con su miniatura: id 9dFRoCe6nTA, privado y programado para las 19:00.
 - Miércoles 30: `videos/2026-12-30-how-many-cables` (Short, 63 s). Aprobado. Falta subirlo. Vota «What saved her?»: el Short del jueves 31 abre con la respuesta B (los cables rotos amontonados en el foso). Las fuentes no coinciden en el motivo exacto (también el aire comprimido): contrastarlo y contarlo con cuidado.
 - Jueves 31: `videos/2026-12-31-she-fell-75-floors` (Short, 63 s). Aprobado por Alex el 28 de diciembre. Falta subirlo.
 - Viernes 1: `videos/2027-01-01-the-power-goes-out` (Short, 55 s). Aprobado por Alex el 28 de diciembre. Falta subirlo. Es el primero con elección y cuenta atrás dentro del vídeo («PICK. NOW.»). El Short del sábado 2 abre con la respuesta B: en casi todos los ascensores de EE. UU. ese botón no acelera nada al pasajero, porque las puertas deben seguir abiertas un mínimo de tiempo; con la llave de bomberos sí funciona.
