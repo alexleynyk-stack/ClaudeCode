@@ -8,3 +8,4 @@
 7. Short 2: `python voz.py short2.json voz4`, `python build4.py`, `python son4.py`, `bash hoja4.sh q p0_.5 p3_.4` (pruebas), `bash todo4.sh`. Necesita `otis.bin.json` (paso 6).
 8. Shorts 3 y 4 (n=5 o 6): `python voz.py short3.json voz5`, `python build56.py 5`, `python son56.py 5`, `E=escena5 bash hoja.sh t p0_.5` (pruebas), `bash todo56.sh 5`, `bash junta56.sh 5`. Para el 4: short4.json, voz6 y 6.
 9. Short 5: igual que el paso 8 con short5.json, voz7 y 7.
+10. Short 6: igual que el paso 8 con short6.json, voz8 y 8. Trae el avión por fuera, la cabina y la ventanilla (AV, IV, MAR) para los vídeos de aviones.

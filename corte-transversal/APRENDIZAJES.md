@@ -20,6 +20,17 @@ Añadidos el 29 dic 2026:
 | shewentballistic | 115 | 28 | 8.100 | «How Sailors Escape a Sunken Submarine» |
 | proveitsyoupov | 3.880 | 48 | 6.100 | «POV: You're the Monster Under the Bed» (54.000): el giro es quién eres tú |
 
+Añadidos el 30 dic 2026 (aviones, con pocas consultas):
+
+| Canal | Suscriptores | Vídeos vistos | Mediana | Qué hace |
+|---|---|---|---|---|
+| strandedinplace | 5.280 | 30 | 97.000 | «Will They Survive The Plane Crash?» (303.000) |
+| Runthe_Wild | 325 | 32 | 15.000 | «How To Survive A Falling Airplane» (28.000) |
+| ToughPickDaily | 932 | 48 | 6.400 | Dilema con dos salidas: «Inflate Your Life Jacket Now or Outside?» |
+| Loreframe3d | 871 | 12 | 8.300 | «If Both Pilots Pass Out, Could You Land the Plane?» (106.000) |
+
+Saltar en un ascensor que cae: 7.400 y 4.100 visitas en canales de 24 y 221 suscriptores. En estas búsquedas los aviones llegan mucho más arriba. El título funciona mejor como pregunta que el espectador ya se ha hecho.
+
 En la misma búsqueda, los «elige una puerta» hechos con Roblox o monigotes se quedan casi todos entre 1.000 y 3.000: elegir no basta, hace falta peligro y una historia.
 
 ## Conclusiones
@@ -38,6 +49,8 @@ Límite: solo vemos los que YouTube enseña, así que hay sesgo hacia los que sa
 - No más de 5 o 6 vídeos seguidos con el mismo escenario, y con desenlaces distintos.
 
 - Desde el Short del 2 de enero: cuenta atrás grande en pantalla cuando la historia tiene un límite de tiempo real.
+- Desde el Short del 3 de enero: velocímetro en pantalla, un cierre de historia (se salva) y salto al siguiente escenario en el mismo vídeo.
+- Del 4 al 7 de enero, aviones: títulos en forma de pregunta o dilema.
 - Próximo escenario: submarino hundido con el aire contado (propuesta para el viernes 8).
 
 ## Monetización (YouTube Help)
