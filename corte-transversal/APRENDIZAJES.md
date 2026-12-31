@@ -50,6 +50,8 @@ En los tres, el título que más destaca es una pregunta. El caso del baño ya e
 | The elevator that won't stop (retitulado el 30) | más de 48 h | 8 |
 | What happens if every elevator cable snaps? (largo) | más de 24 h | 0 |
 
+Primera estadística de Windsor (día 28, primer Short): 6 visitas y un 43 % del vídeo visto de media. Windsor va con unos días de retraso: comparar con los siguientes cuando lleguen.
+
 Son pocos datos: no demuestran la causa. Apuntan a preguntas cortas y a Shorts.
 
 ## Conclusiones
