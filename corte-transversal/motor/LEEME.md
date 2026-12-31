@@ -9,3 +9,4 @@
 8. Shorts 3 y 4 (n=5 o 6): `python voz.py short3.json voz5`, `python build56.py 5`, `python son56.py 5`, `E=escena5 bash hoja.sh t p0_.5` (pruebas), `bash todo56.sh 5`, `bash junta56.sh 5`. Para el 4: short4.json, voz6 y 6.
 9. Short 5: igual que el paso 8 con short5.json, voz7 y 7.
 10. Short 6: igual que el paso 8 con short6.json, voz8 y 8. Trae el avión por fuera, la cabina y la ventanilla (AV, IV, MAR) para los vídeos de aviones.
+11. Short 7: igual que el paso 8 con short7.json, voz9 y 9. Trae el avión de tres motores, los mandos, el motor cayendo, el campo y la puerta del baño. El último plano (segundo 52.5) es la portada vertical del primer Short: `node r.mjs escena9 s 1080 h_port 52.5`.

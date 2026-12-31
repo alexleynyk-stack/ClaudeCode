@@ -79,6 +79,25 @@ elif n_=="8":
     add(T("t2")-.16,mot(DE-T("t2")+.2,128),1.5);add(DE,golpe(),2.8);add(DE,metal(1.6,68),1.8);add(DE+.02,ladr(.9),1.3);add(DE+.1,viento(D-DE-.5),1.0);add(DE+.45,whoosh(.8),1.2)
     add(T("q")-.1,alarma(T("z")-T("q")),1.0);add(T("q"),cruj(1.4,60),.8);[add(T("q")+i*.62,lat(),.8) for i in range(int((T("z")-T("q"))/.62))];add(T("z")-.1,mot(D-T("z")-.3,60),.9)
     P=[0,W("h1",2),T("h2")-.05,T("h2")+.05,T("s1"),MA+.3,SA,T("s3"),T("s4"),T("s5"),T("q1"),T("a1")-.05,T("a1")+.1,T("s6"),GO-.05,GO+.05,GO+.35,GO+.45,T("s7"),T("s8"),T("t1"),T("t2"),DE,DE+.4,T("q"),T("B"),D-.4,D];V=[1.5,1.2,1.6,.8,.9,1.9,1.0,.5,.8,1.2,1.5,2.0,.7,1.1,2.1,2.0,1.0,.05,.15,.4,.25,.9,2.0,1.3,1.3,1.7,1.4,0];PUL=((T("s5"),T("a1")),(T("s6"),GO))
+elif n_=="9":
+    ROT=W("s4",5)+.05;CA=W("s4",7)-.10;Q1=T("q1");A1=T("a1");TO=T("s6")+.36;LE=W("s6",4)-.12
+    def mot(d,f=92):n,t=nn(d);y=lpf(rng.normal(size=n),900)*1.1+.16*np.sin(2*np.pi*f*t)+.07*np.sin(2*np.pi*f*7.03*t);return y*env(n,.15,.2)*.5
+    def alarma(d):n,t=nn(d);return (np.sin(2*np.pi*880*t)*((t%.5)<.18)+np.sin(2*np.pi*660*t)*(((t+.25)%.5)<.18))*env(n,.02,.05)*.16
+    def pajaros(d):
+        n=int(d*SR);x=np.zeros(n)
+        for i in range(int(d*2.2)):
+            m,t=nn(.12);j=int(rng.random()*(n-m));x[j:j+m]+=np.sin(2*np.pi*(2600+900*rng.random()+500*np.sin(40*t))*t)*np.hanning(m)*.12
+        return x+lpf(rng.normal(size=n),500)*.25*env(n,.2,.2)
+    add(0,golpe(),2.4);add(0,metal(1.5,66),1.5);add(.02,ladr(.8),1.1);add(.1,viento(T("h2")-.1),1.0);add(W("h1",5)-.1,alarma(T("h2")-W("h1",5)),1.0);[add(W("h1",5)+i*.5,lat(),.9) for i in range(2)]
+    add(T("h2")-.12,whoosh(.4),.8);add(W("h2",4)-.05,ding(),.7);add(T("s1")-.12,cruj(1.5,58),1.2);[add(T("s1")+i*.3,lat(),.7) for i in range(4)];add(W("s1",8)-.12,mot(T("s3")-W("s1",8),84),1.0)
+    add(T("s2")-.12,whoosh(.5),.7);add(W("s3",3),golpe(),1.1);add(T("s3")-.12,mot(ROT-T("s3")+.1,104),.9);add(T("s4")-.14,riser(ROT-T("s4")+.14),1.9)
+    add(ROT,golpe(),3.0);add(ROT,metal(1.7,58),2.0);add(ROT+.02,ladr(1.2),1.7);add(ROT+.05,clunk(),2.0);add(CA,viento(Q1-CA-.05),1.9);[add(CA+i*.22,whoosh(.3),.5) for i in range(int((Q1-CA-.3)/.22))]
+    add(Q1-.12,golpe(),1.2);add(Q1-.05,alarma(A1-Q1-.1),1.3);[add(Q1+.1+i*.24,tick(),1.7) for i in range(int((A1-Q1-.2)/.24))]
+    add(A1-.1,whoosh(.4),.9);add(A1,ding(),.8);add(W("a1",1)-.1,alarma(T("s5")-W("a1",1)-.3),.8);add(T("s5")-.14,mot(T("s6")-T("s5")+.1,88),.9);add(W("s5",9)-.1,metal(1.0,120),.8)
+    add(T("s6")-.14,mot(LE-T("s6")+.14,70),.9);add(TO,zap(.15),.4);add(TO,lpf(rng.normal(size=int(.35*SR)),3500)*env(int(.35*SR),.02,.2),.9);add(TO,golpe(),1.4);[add(LE+.1+i*.4,paso(),1.0) for i in range(2)];add(W("s6",6),metal(.7,150),.7)
+    add(T("s7")-.14,pajaros(T("s8")-T("s7")+1.4),1.4);add(W("s7",6),golpe(),1.0);add(W("s8",7)-.1,riser(1.2),1.0);[add(W("s8",8)+.1+i*.21,ding(1300+170*(i%3))[:int(.13*SR)],.5) for i in range(7)]
+    add(T("q")-.14,golpe(),1.1);[add(T("q")+i*.62,lat(),.9) for i in range(int((T("z")-T("q"))/.62))];add(T("z")-.1,puerta(1.5),1.2);add(T("z")+.3,cruj(1.6,120),.7)
+    P=[0,T("h2")-.05,T("h2")+.05,T("s1"),W("s1",8),T("s2"),T("s3"),T("s4"),ROT-.05,ROT+.1,CA,Q1-.1,Q1,A1-.1,A1+.05,T("s5"),T("s6"),LE,T("s7"),T("s8"),W("s8",7),T("q"),T("B"),D-.4,D];V=[1.9,1.6,.8,1.5,.6,.6,.7,1.0,2.1,1.2,1.6,1.8,1.3,2.0,.5,.9,.7,1.0,.4,.8,1.5,1.2,1.7,1.5,0];PUL=((T("s4"),ROT),(Q1,A1))
 else:
     ZE=W("h1",4);LK=W("h4",2)-.02;DI=W("s4",4)-.05;WN=W("s4",7)-.02;AB=W("t1",6)-.15;OJ=W("t2",8)-.05;P2=W("t3",8)+.05;PR=[W("t3",3),P2,P2+.4,W("t3",10)+.05];JO=T("h3",1)+.12
     M(0,ZE,60,56,.6);add(0,golpe(),.6);[add(ZE-.42+i*.1,tick(),1.4) for i in range(5)];add(ZE,apag(),1.9);add(ZE,clunk(),1.7);add(ZE+.05,cruj(1.2,46),.8)

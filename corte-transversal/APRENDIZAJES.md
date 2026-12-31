@@ -33,6 +33,25 @@ Saltar en un ascensor que cae: 7.400 y 4.100 visitas en canales de 24 y 221 susc
 
 En la misma búsqueda, los «elige una puerta» hechos con Roblox o monigotes se quedan casi todos entre 1.000 y 3.000: elegir no basta, hace falta peligro y una historia.
 
+Añadidos el 31 dic 2026 (motores que se caen, tres consultas; una no dio nada):
+
+| Canal | Suscriptores | Vídeos vistos | Mediana | Qué hace |
+|---|---|---|---|---|
+| CutAwayWhy | 49 | 12 | 1.200 | «One Engine Quits at 35,000 Feet. What Do You Do?» (7.100, unas 6 veces su mediana) |
+| CriticalHourTV | 38 | 48 | 137 | «What If a Jet Engine Loses a Blade? (Part 2)» (5.400, unas 39 veces su mediana) |
+| OverWingCreates | 18 | 19 | 1.300 | «How Did a Leaking Toilet Rip an Engine Off a Jet?» (2.400): el mismo caso real que el nuestro |
+
+En los tres, el título que más destaca es una pregunta. El caso del baño ya está contado: lo nuestro tiene que ser distinto por la votación y por la historia a «you».
+
+## Nuestros vídeos entre sí (contador público, 31 dic a las 2:50)
+| Vídeo | Tiempo publicado | Visitas |
+|---|---|---|
+| How many cables hold an elevator? | 8 h | 61 |
+| The elevator that won't stop (retitulado el 30) | más de 48 h | 8 |
+| What happens if every elevator cable snaps? (largo) | más de 24 h | 0 |
+
+Son pocos datos: no demuestran la causa. Apuntan a preguntas cortas y a Shorts.
+
 ## Conclusiones
 1. La elección se resuelve en el mismo vídeo. Krampus (thecreeptor): 172.000 visitas y unos 4.000 comentarios. Un Short explicativo de 2 M (SIM3DExplains): 126.
 2. Peligro en la primera frase y algo ya ocurriendo en el primer fotograma.
@@ -51,6 +70,7 @@ Límite: solo vemos los que YouTube enseña, así que hay sesgo hacia los que sa
 - Desde el Short del 2 de enero: cuenta atrás grande en pantalla cuando la historia tiene un límite de tiempo real.
 - Desde el Short del 3 de enero: velocímetro en pantalla, un cierre de historia (se salva) y salto al siguiente escenario en el mismo vídeo.
 - Del 4 al 7 de enero, aviones: títulos en forma de pregunta o dilema.
+- Desde el Short del 4 de enero: el primer plano ya es el accidente, el título es una pregunta y no regala la respuesta, y hay un contador (la altura) en la caída. Los largos esperan hasta que los Shorts traigan público.
 - Próximo escenario: submarino hundido con el aire contado (propuesta para el viernes 8).
 
 ## Monetización (YouTube Help)

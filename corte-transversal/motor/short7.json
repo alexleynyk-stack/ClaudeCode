@@ -1,0 +1,17 @@
+{"sid":9,"lines":[
+{"k":"h1","t":"The engine just fell off. Are you going down?","v":0.98,"g":0.35},
+{"k":"h2","t":"No. The answer was B.","v":0.95,"g":0.35},
+{"k":"s1","t":"The plane shakes. It pulls to one side. And it keeps flying.","v":0.97,"g":0.35},
+{"k":"s2","t":"Airliners are built to survive a dead engine.","v":0.98,"g":0.3},
+{"k":"s3","t":"But a missing one? It really happened. Nineteen ninety, high over Florida.","v":0.98,"g":0.35},
+{"k":"s4","t":"A loud bang. An engine rips off, and falls more than six miles.","v":0.98,"g":0.35},
+{"k":"q1","t":"Who knows it's gone?","v":0.95,"g":1.7},
+{"k":"a1","t":"Nobody. The pilots think it just stopped working.","v":0.96,"g":0.35},
+{"k":"s5","t":"A hundred and forty-five people fly on, with a hole where the engine was.","v":0.98,"g":0.35},
+{"k":"s6","t":"They land in Tampa. Someone looks up.","v":0.96,"g":0.4},
+{"k":"s7","t":"The engine turns up in a field.","v":0.96,"g":0.35},
+{"k":"s8","t":"And the thing that ripped it off? It had already melted.","v":0.94,"g":0.6},
+{"k":"q","t":"So what was it?","v":0.95,"g":0.3},
+{"k":"A","t":"A. A frozen bird.","v":0.96,"g":0.25},
+{"k":"B","t":"B. The toilet.","v":0.94,"g":0.4},
+{"k":"z","t":"Vote now. The answer is in the next video.","v":0.95,"g":1.3}]}
