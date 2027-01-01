@@ -1,0 +1,7 @@
+cand/f4/16.5.jpg|cand/c2.jpg|WILL IT|HOLD?
+cand/f5/24.5.jpg|cand/c3.jpg|75 FLOORS|ALIVE?
+cand/f6/luz.jpg|cand/c4.jpg|DO YOU|FALL?
+cand/f7/15.5.jpg|cand/c5.jpg|WILL IT|CLOSE?
+cand/f8/1.jpg|cand/c6.jpg|JUMP|OR NOT?
+cand/f9/20.3.jpg|cand/c7.jpg|WHAT|DID THIS?
+cand/f10/22.8.jpg|cand/c8.jpg|TOILET|DID THIS?
