@@ -98,6 +98,26 @@ elif n_=="9":
     add(T("s7")-.14,pajaros(T("s8")-T("s7")+1.4),1.4);add(W("s7",6),golpe(),1.0);add(W("s8",7)-.1,riser(1.2),1.0);[add(W("s8",8)+.1+i*.21,ding(1300+170*(i%3))[:int(.13*SR)],.5) for i in range(7)]
     add(T("q")-.14,golpe(),1.1);[add(T("q")+i*.62,lat(),.9) for i in range(int((T("z")-T("q"))/.62))];add(T("z")-.1,puerta(1.5),1.2);add(T("z")+.3,cruj(1.6,120),.7)
     P=[0,T("h2")-.05,T("h2")+.05,T("s1"),W("s1",8),T("s2"),T("s3"),T("s4"),ROT-.05,ROT+.1,CA,Q1-.1,Q1,A1-.1,A1+.05,T("s5"),T("s6"),LE,T("s7"),T("s8"),W("s8",7),T("q"),T("B"),D-.4,D];V=[1.9,1.6,.8,1.5,.6,.6,.7,1.0,2.1,1.2,1.6,1.8,1.3,2.0,.5,.9,.7,1.0,.4,.8,1.5,1.2,1.7,1.5,0];PUL=((T("s4"),ROT),(Q1,A1))
+elif n_=="10":
+    CAE=W("s4",2)+.05;Q1=T("q1");A1=T("a1");HIT=W("s5",1)+.02;RIP=W("s5",9)+.02;FLU=W("t1",13)+.02;TO=T("s7")+.58;CE=W("t1",5)+.16
+    def mot(d,f=92):n,t=nn(d);y=lpf(rng.normal(size=n),900)*1.1+.16*np.sin(2*np.pi*f*t)+.07*np.sin(2*np.pi*f*7.03*t);return y*env(n,.15,.2)*.5
+    def gota():n,t=nn(.16);return np.sin(2*np.pi*(900*t+2600*t*t))*np.exp(-t*26)*.55
+    def hielo(d=.5):
+        n=int(d*SR);x=np.zeros(n+SR//4)
+        for i in range(int(d*34)):
+            m,t=nn(.07);j=int(rng.random()*n);x[j:j+m]+=(np.sin(2*np.pi*(1700+2600*rng.random())*t)*.35+(rng.normal(size=m)-lpf(rng.normal(size=m),2500))*.25)*np.exp(-t*70)
+        return x
+    def vacio(d):n,t=nn(d);f=300+900*(1-np.exp(-t*7));return ((rng.normal(size=n)-lpf(rng.normal(size=n),900))*.55+.22*np.tanh(3*np.sin(2*np.pi*np.cumsum(f)/SR))+lpf(rng.normal(size=n),700)*.8)*np.minimum(1,t*9)*env(n,.02,.25)*.8
+    add(0,golpe(),2.6);add(0,metal(1.5,60),1.7);add(.02,ladr(.9),1.3);add(.1,viento(1.4),1.0);add(T("h2")-.12,puerta(.9),1.2);add(W("h2",3),ding(),.8);add(W("h2",4)-.1,mot(T("s1")-W("h2",4),96),.8);[add(W("h2",7)-.05+i*.16,golpe(),1.0) for i in range(3)]
+    add(T("s1")-.12,mot(T("s4")-T("s1"),104),.75);add(W("s1",4)-.1,whoosh(.4),.8);add(W("s2",2)-.02,clunk(),1.5);add(W("s2",2),cruj(.5,110),.8);[add(W("s2",5)+i*.36,gota(),1.3) for i in range(7)]
+    add(W("s3",3)-.05,golpe(),1.1);add(W("s3",3),viento(1.2),.7);add(W("s3",6)-.1,hielo(T("s4")-W("s3",6)),1.3);add(W("s3",6)-.1,riser(CAE-W("s3",6)+.1),1.6);add(CAE,snap(),1.6);add(CAE,hielo(.5),1.8);add(CAE,golpe(),1.6);add(CAE+.05,whoosh(.6),1.0)
+    add(Q1-.1,viento(A1-Q1),1.1);[add(Q1+.1+i*.24,tick(),1.7) for i in range(int((A1-Q1-.2)/.24))];add(A1-.1,mot(HIT-A1+.1,150),1.2);add(A1,ding(),.7);add(A1+.2,riser(HIT-A1-.2),1.7)
+    add(HIT,golpe(),2.8);add(HIT,ladr(1.0),1.6);add(HIT,hielo(.7),2.0);add(HIT+.03,metal(.9,130),1.5);[add(HIT+.3+i*.13,clunk(),1.1) for i in range(int((RIP-HIT-.5)/.13))];add(W("s5",3)-.1,apag(),1.5);add(W("s5",5),metal(max(.6,RIP-W("s5",5)),95),1.5)
+    add(RIP,golpe(),3.0);add(RIP,metal(1.6,55),2.0);add(RIP+.02,ladr(1.2),1.6);add(RIP+.1,viento(T("s6")-RIP-.1),1.3)
+    for k_ in(0,2,4):add(W("s6",k_)-.05,golpe(),1.7);add(W("s6",k_)-.05,clunk(),1.2)
+    add(T("s6")-.1,mot(T("s7")-T("s6"),88),.6);add(T("s7")-.12,mot(1.9,70),.9);add(TO,lpf(rng.normal(size=int(.35*SR)),3500)*env(int(.35*SR),.02,.2),.9);add(TO,golpe(),1.4);add(W("s7",4)+.1,ding(990),.7)
+    add(T("t1")-.12,mot(FLU-T("t1"),64),.35);add(CE-.14,puerta(.2),1.2);add(CE,clunk(),2.0);add(CE+.02,ding(660),.5);add(W("t1",9),cruj(.5,90),.5);add(W("t1",11),riser(FLU-W("t1",11)),1.3);add(FLU-.06,boton(),1.8);add(FLU,golpe(),1.5);add(FLU+.02,vacio(T("z")-FLU+.2),1.0);add(T("z")+.2,vacio(D-T("z")-.5),.8)
+    P=[0,T("h2")-.05,T("h2")+.05,W("h2",7),T("s1"),W("s2",5),T("s3"),W("s3",6),CAE-.05,CAE+.1,Q1,A1-.1,A1+.05,HIT-.05,HIT+.1,RIP-.05,RIP+.1,T("s6"),T("s7"),T("t1"),CE,FLU-.05,FLU+.05,T("q"),T("B"),D-.4,D];V=[1.9,1.6,.8,1.2,.5,.7,.9,1.1,2.0,.8,1.3,2.0,.8,2.0,1.1,2.1,1.0,1.4,.6,.5,.6,1.4,.8,1.1,1.6,1.4,0];PUL=((W("s3",6),CAE),(Q1,A1))
 else:
     ZE=W("h1",4);LK=W("h4",2)-.02;DI=W("s4",4)-.05;WN=W("s4",7)-.02;AB=W("t1",6)-.15;OJ=W("t2",8)-.05;P2=W("t3",8)+.05;PR=[W("t3",3),P2,P2+.4,W("t3",10)+.05];JO=T("h3",1)+.12
     M(0,ZE,60,56,.6);add(0,golpe(),.6);[add(ZE-.42+i*.1,tick(),1.4) for i in range(5)];add(ZE,apag(),1.9);add(ZE,clunk(),1.7);add(ZE+.05,cruj(1.2,46),.8)

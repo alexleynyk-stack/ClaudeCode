@@ -1,0 +1,17 @@
+{"sid":9,"lines":[
+{"k":"h1","t":"The toilet did this.","v":0.95,"g":0.35},
+{"k":"h2","t":"The answer was B. And it happened three times.","v":0.97,"g":0.35},
+{"k":"s1","t":"Outside the plane, there's a tiny door. It's where they empty the toilet.","v":0.99,"g":0.3},
+{"k":"s2","t":"Today, it doesn't seal. And it drips.","v":0.95,"g":0.4},
+{"k":"s3","t":"Up here, it's sixty below zero. Drop by drop, the ice grows.","v":0.97,"g":0.35},
+{"k":"s4","t":"Until it lets go.","v":0.93,"g":0.35},
+{"k":"q1","t":"Where does it go?","v":0.95,"g":1.7},
+{"k":"a1","t":"Into the engine. It was right behind.","v":0.96,"g":0.35},
+{"k":"s5","t":"One blade snaps. The engine stops so fast, it rips itself off the plane.","v":0.99,"g":0.4},
+{"k":"s6","t":"Nineteen seventy-four. Nineteen eighty-five. Nineteen ninety.","v":1.0,"g":0.3},
+{"k":"s7","t":"And all three planes landed.","v":0.95,"g":0.5},
+{"k":"t1","t":"Now it's your turn. You lock the door. You sit down. You press flush.","v":0.97,"g":0.35},
+{"k":"q","t":"Can it pull you in?","v":0.95,"g":0.3},
+{"k":"A","t":"A. Yes. It won't let go.","v":0.96,"g":0.25},
+{"k":"B","t":"B. No. It just screams.","v":0.95,"g":0.4},
+{"k":"z","t":"Vote now. The answer is in the next video.","v":0.95,"g":1.3}]}

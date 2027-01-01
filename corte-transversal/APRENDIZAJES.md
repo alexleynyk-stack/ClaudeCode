@@ -43,12 +43,24 @@ Añadidos el 31 dic 2026 (motores que se caen, tres consultas; una no dio nada):
 
 En los tres, el título que más destaca es una pregunta. El caso del baño ya está contado: lo nuestro tiene que ser distinto por la votación y por la historia a «you».
 
+Añadidos el 1 ene 2027 (baños de avión, tres consultas; una no dio nada):
+
+| Canal | Suscriptores | Vídeos vistos | Mediana | Qué hace |
+|---|---|---|---|---|
+| itreallyworks.official | 19 | 37 | 1.200 | «Why Is A Plane Toilet So LOUD?» (6.100) |
+| TheOrdinaryMachineDoc | 4 | 5 | 1.100 | «What Happens When You Flush The Toilet On An Airplane?» (4.000) |
+| NothingIsRandomHQ | 787 | 48 | 1.700 | «What Really Happens When You Flush on a Plane» (20.000) |
+
+El tema llega a canales casi sin suscriptores, pero la misma explicación está hecha docenas de veces y casi todas se quedan entre 1.000 y 6.000. Hay que darle peligro e historia. «¿Y si tiras de la cadena sentado?» (8.000 en NeuronCandy3D) es la pregunta que mejor encaja con la votación.
+
 ## Nuestros vídeos entre sí (contador público, 31 dic a las 2:50)
 | Vídeo | Tiempo publicado | Visitas |
 |---|---|---|
 | How many cables hold an elevator? | 8 h | 61 |
 | The elevator that won't stop (retitulado el 30) | más de 48 h | 8 |
 | What happens if every elevator cable snaps? (largo) | más de 24 h | 0 |
+
+A las 8 horas, a igualdad de tiempo: «How many cables hold an elevator?» 61 y «She fell 75 floors and survived» 4. El segundo cuenta el final en el título; el primero lo pregunta. También era Nochevieja, así que no es una prueba.
 
 Primera estadística de Windsor (día 28, primer Short): 6 visitas y un 43 % del vídeo visto de media. Windsor va con unos días de retraso: comparar con los siguientes cuando lleguen.
 
@@ -73,6 +85,7 @@ Límite: solo vemos los que YouTube enseña, así que hay sesgo hacia los que sa
 - Desde el Short del 3 de enero: velocímetro en pantalla, un cierre de historia (se salva) y salto al siguiente escenario en el mismo vídeo.
 - Del 4 al 7 de enero, aviones: títulos en forma de pregunta o dilema.
 - Desde el Short del 4 de enero: el primer plano ya es el accidente, el título es una pregunta y no regala la respuesta, y hay un contador (la altura) en la caída. Los largos esperan hasta que los Shorts traigan público.
+- Desde el Short del 5 de enero: la respuesta a la votación anterior llega en el primer segundo, con el accidente ya en marcha; cambio de plano cada 2 segundos de media, y 50 segundos o menos.
 - Próximo escenario: submarino hundido con el aire contado (propuesta para el viernes 8).
 
 ## Monetización (YouTube Help)

@@ -10,3 +10,4 @@
 9. Short 5: igual que el paso 8 con short5.json, voz7 y 7.
 10. Short 6: igual que el paso 8 con short6.json, voz8 y 8. Trae el avión por fuera, la cabina y la ventanilla (AV, IV, MAR) para los vídeos de aviones.
 11. Short 7: igual que el paso 8 con short7.json, voz9 y 9. Trae el avión de tres motores, los mandos, el motor cayendo, el campo y la puerta del baño. El último plano (segundo 52.5) es la portada vertical del primer Short: `node r.mjs escena9 s 1080 h_port 52.5`.
+12. Short 8: igual que el paso 8 con short8.json, voz10 y 10, pero con `bash prep.sh 10` en lugar de build56 (además renombra los identificadores que choquen). Trae la trampilla del baño, el hielo, el impacto en el motor y el baño por dentro.
