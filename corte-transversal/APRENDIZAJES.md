@@ -66,6 +66,18 @@ Primera estadística de Windsor (día 28, primer Short): 6 visitas y un 43 % del
 
 Son pocos datos: no demuestran la causa. Apuntan a preguntas cortas y a Shorts.
 
+## Repaso del 2 de enero (búsquedas «pick a door», «would you survive», «falling elevator»)
+| Vídeo | Canal (suscriptores) | Visitas |
+|---|---|---|
+| Should You Jump in a Falling Elevator? | SomethingToLearnn (29) | 5.600 |
+| Your Elevator Drops. Do You Jump or Lie Down? | HatchBuildsTV (307) | 4.900 |
+| Pick a Door! Only ONE Survives | what_if_5_30sec (372) | 4.400 |
+| Would You Survive Part 4? 4 Questions, 1 Mistake = OUT! | 2DSceneToons (1.040) | 16.000 |
+
+- Canales de menos de 400 suscriptores pasan de 4.000 con un dilema de ascensor en el título, el mismo tema que nuestro Short del domingo 3.
+- Los nuestros a las 8 h: «How many cables…?» 61, «The power goes out… Pick A or B» 18, «She fell 75 floors… and survived» 4 (en Nochevieja). Vuelven a ganar los que preguntan. Siguen siendo pocos datos.
+- Mejora aplicada al Short del 6 de enero: un objeto que perder (el anillo de la abuela), para que la elección importe aunque no haya peligro de muerte, y 44 segundos.
+
 ## Conclusiones
 1. La elección se resuelve en el mismo vídeo. Krampus (thecreeptor): 172.000 visitas y unos 4.000 comentarios. Un Short explicativo de 2 M (SIM3DExplains): 126.
 2. Peligro en la primera frase y algo ya ocurriendo en el primer fotograma.
@@ -86,6 +98,7 @@ Límite: solo vemos los que YouTube enseña, así que hay sesgo hacia los que sa
 - Del 4 al 7 de enero, aviones: títulos en forma de pregunta o dilema.
 - Desde el Short del 4 de enero: el primer plano ya es el accidente, el título es una pregunta y no regala la respuesta, y hay un contador (la altura) en la caída. Los largos esperan hasta que los Shorts traigan público.
 - Desde el Short del 5 de enero: la respuesta a la votación anterior llega en el primer segundo, con el accidente ya en marcha; cambio de plano cada 2 segundos de media, y 50 segundos o menos.
+- Desde el Short del 6 de enero: algo personal en juego en cada historia, no solo el peligro.
 - Próximo escenario: submarino hundido con el aire contado (propuesta para el viernes 8).
 
 ## Monetización (YouTube Help)

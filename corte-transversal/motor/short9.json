@@ -1,0 +1,16 @@
+{"sid":9,"lines":[
+{"k":"h1","t":"You flushed sitting down. Does it pull you in?","v":0.99,"g":0.3},
+{"k":"h2","t":"No. The answer was B. It just screams.","v":0.96,"g":0.35},
+{"k":"s1","t":"That scream is air, moving at three hundred miles an hour.","v":0.98,"g":0.35},
+{"k":"s2","t":"To trap you, it needs a perfect seal. A normal seat has gaps.","v":0.98,"g":0.3},
+{"k":"s3","t":"So you stand up. You're safe.","v":0.95,"g":0.4},
+{"k":"s4","t":"But your ring isn't.","v":0.92,"g":0.5},
+{"k":"s5","t":"It was your grandmother's. And it's spinning around the hole.","v":0.97,"g":0.3},
+{"k":"q1","t":"Grab it, or let it go?","v":0.97,"g":2.2},
+{"k":"a1","t":"Let it go. At that speed, you never had a chance.","v":0.97,"g":0.35},
+{"k":"s7","t":"Under the floor, it flies through a pipe, toward the back of the plane.","v":1.0,"g":0.35},
+{"k":"s8","t":"Then, it stops.","v":0.9,"g":0.6},
+{"k":"q","t":"Where is your ring now?","v":0.95,"g":0.3},
+{"k":"A","t":"A. Falling through the sky.","v":0.96,"g":0.25},
+{"k":"B","t":"B. Still on the plane.","v":0.95,"g":0.4},
+{"k":"z","t":"Vote now. The answer is in the next video.","v":0.95,"g":1.3}]}
